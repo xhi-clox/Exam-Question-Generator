@@ -1,0 +1,198 @@
+{
+  "exam": {
+    "school": "Sample Primary School",
+    "title": "First Terminal Examination",
+    "class": "5",
+    "subject": "English",
+    "time": "2 Hours 30 Minutes",
+    "marks": 70
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "title": "1. Choose the correct answer from the alternatives. Write only the answer on the answer paper.",
+      "type": "mcq",
+      "passage": "The Sundarbans is a large forest of mangrove trees in Bangladesh. It protects our country in many ways. The strong roots of the mangrove trees save the land from the big waves. The roots keep our lands safe from coastal erosion. The Sundarbans is in the southwestern part of Bangladesh. It is located in Khulna, Satkhira and Bagerhat districts. It was declared a World Heritage Site by the United Nations Educational, Scientific and Cultural Organization (UNESCO) in 1997. The Sundarbans provides a large number of wildlife. The Royal Bengal Tiger, spotted deer, saltwater crocodile, Irrawaddy dolphins and various types of beautiful birds are the main attractions of this forest. People visit here from home and abroad to enjoy the natural beauties and the wildlife. The Sundarbans helps us in many ways. It guards our land from tsunamis, cyclones, and tidal waves. The Sundarbans is a habitat for many endangered animals. It is also a good source of palm leaves, wood and honey. Local people collect these resources for their livelihood. To keep our country safe from natural disasters, we should protect the Sundarbans.",
+      "totalMarks": "1 * 5 = 5",
+      "questions": [
+        {
+          "id": "q1_1",
+          "q": "Where is the Sundarbans located?",
+          "options": ["i. Dhaka", "ii. Chattogram", "iii. Khulna, Satkhira and Bagerhat", "iv. Sylhet"],
+          "marks": 1
+        },
+        {
+          "id": "q1_2",
+          "q": "What type of forest is the Sundarbans?",
+          "options": ["(i) Rain forest", "(ii) Bamboo forest", "(iii) Mangrove forest", "(iv) Cloud forest"],
+          "marks": 1
+        },
+        {
+          "id": "q1_3",
+          "q": "When was it declared a World Heritage site?",
+          "options": ["(i) 1987", "(ii) 1990", "(iii) 1997", "(iv) 2001"],
+          "marks": 1
+        },
+        {
+          "id": "q1_4",
+          "q": "Which is the main animal of the Sundarbans?",
+          "options": ["(i) Elephant", "(ii) Lion", "(iii) Royal Bengal tiger", "(iv) Snake"],
+          "marks": 1
+        },
+        {
+          "id": "q1_5",
+          "q": "What protects the land from big waves?",
+          "options": ["(i) Water", "(ii) Mangrove Roots", "(iii) Soil", "(iv) Wind"],
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. Fill in the blanks with appropriate words.",
+      "type": "fill",
+      "instruction": "1997, mangrove, honey, Khulna, Heritage, roots, waves, tiger, forest",
+      "totalMarks": "1 * 5 = 5",
+      "questions": [
+        { "id": "q2_1", "q": "(a) The Sundarbans is a large ________ of mangrove trees.", "marks": 1 },
+        { "id": "q2_2", "q": "(b) The strong ________ save the land from big waves.", "marks": 1 },
+        { "id": "q2_3", "q": "(c) It is located in Khulna, Satkhira and Bagerhat ________.", "marks": 1 },
+        { "id": "q2_4", "q": "(d) It was declared a World ________ Site in 1997.", "marks": 1 },
+        { "id": "q2_5", "q": "(e) Local people collect ________ from the Sundarbans.", "marks": 1 }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. Answer the following questions.",
+      "type": "short",
+      "totalMarks": "10",
+      "questions": [
+        { "id": "q3_1", "q": "(a) When was it declared a World Heritage site?", "marks": 2 },
+        { "id": "q3_2", "q": "(b) What do you know about the location of the Sundarbans?", "marks": 4 },
+        { "id": "q3_3", "q": "(c) How does the Sundarbans protect our country?", "marks": 4 }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. Match the words in Column A with their meanings in Column B. Two extra meanings are given in column B.",
+      "type": "matching",
+      "passage": "Roni lives with his parents in a beautiful house. There is a big yard in front of their house. Roni reads in a local government primary school. He is a student of class 5. He likes gardening. He made a flower garden in front of their house. It gives him much pleasure. Everyday Roni works in the garden at least an hour. On holidays he works more in the garden. His parents help him in the garden. Roni waters the plants regularly. He keeps the garden clean. He made a fence around the garden to save the plants from cows and goats. There are many kinds of flowers in his garden. He becomes very happy when the garden is full of flowers. When his friends or relatives come to visit his house, he takes them into his garden to show them various kinds of flowers. They become surprised and very happy to see the garden. Roni also grows some vegetables in one corner of the garden. His mother is very happy to have the vegetables. Roni feels very proud of his garden.",
+      "totalMarks": "1 * 5 = 5",
+      "questions": [
+        {
+          "id": "q4_1",
+          "pairs": [
+            { "left": "(a) pleasure", "right": "(iii) a feeling of enjoyment" },
+            { "left": "(b) fence", "right": "(i) a barrier made of wood, wire or metal to protect an area" },
+            { "left": "(c) relatives", "right": "(v) kith and kin" },
+            { "left": "(d) surprised", "right": "(vii) showing an emotion for an unexpected event" },
+            { "left": "(e) proud", "right": "(iv) state of being arrogant" }
+          ],
+          "marks": 5
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. Answer the following questions in a sentence or sentences.",
+      "type": "short",
+      "totalMarks": "5",
+      "questions": [
+        { "id": "q5_1", "q": "(a) What does Roni grow in his garden?", "marks": 1 },
+        { "id": "q5_2", "q": "(b) Why did Roni make a fence around his garden, and how do his parents help him?", "marks": 2 },
+        { "id": "q5_3", "q": "(c) How does Roni's hobby of gardening bring happiness to his family and friends?", "marks": 2 }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. Rearrange the given words in the correct order to make meaningful sentences.",
+      "type": "rearrange",
+      "totalMarks": "2 * 5 = 10",
+      "questions": [
+        { "id": "q6_1", "q": "(a) trip/the/planned/school/a/field.", "marks": 2 },
+        { "id": "q6_2", "q": "(b) by/they/school/from/started/bus.", "marks": 2 },
+        { "id": "q6_3", "q": "(c) songs/they/together/sang.", "marks": 2 },
+        { "id": "q6_4", "q": "(d) guide/Mr. Kamal/them/greeted/the.", "marks": 2 },
+        { "id": "q6_5", "q": "(e) memorable/was/a/trip/it.", "marks": 2 }
+      ]
+    },
+    {
+      "id": "s6_or",
+      "title": "OR, 6. Make meaningful sentences with the following words:",
+      "type": "sentence",
+      "totalMarks": "2 * 5 = 10",
+      "questions": [
+        { "id": "q6_or_1", "q": "scientific, cultural, wildlife, live, attraction", "marks": 10 }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. Rewrite the following text using capital letters and punctuation marks.",
+      "type": "grammar",
+      "totalMarks": "10",
+      "questions": [
+        { "id": "q7_1", "q": "their class teacher mr. khan went with them on this trip.", "marks": 10 }
+      ]
+    },
+    {
+      "id": "s7_or_i",
+      "title": "OR, 7(i). Fill in the blanks with appropriate words from the box.",
+      "type": "fill",
+      "instruction": "for, of, in, to, up",
+      "totalMarks": "2 * 5 = 10",
+      "questions": [
+        { "id": "q7_or_i_1", "q": "(a) Indonesia is a big country made ________ many islands.", "marks": 2 },
+        { "id": "q7_or_i_2", "q": "(b) Bali is one of the popular sea beaches ________ the world.", "marks": 2 },
+        { "id": "q7_or_i_3", "q": "(c) People love going ________ the beach.", "marks": 2 },
+        { "id": "q7_or_i_4", "q": "(d) It is famous ________ its traditional dances and music.", "marks": 2 },
+        { "id": "q7_or_i_5", "q": "(e) The capital city ________ Indonesia is Jakarta.", "marks": 2 }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "8. Complete the following sentences using correct form of verbs.",
+      "type": "grammar",
+      "totalMarks": "1 * 5 = 5",
+      "questions": [
+        { "id": "q8_1", "q": "(a) Most of the people ________ (believe) this.", "marks": 1 },
+        { "id": "q8_2", "q": "(b) There ________ (be) some books about Kishoreganj.", "marks": 1 },
+        { "id": "q8_3", "q": "(c) She ________ (want) to share information with others.", "marks": 1 },
+        { "id": "q8_4", "q": "(d) Some rivers ________ (run) through this district.", "marks": 1 },
+        { "id": "q8_5", "q": "(e) Famous painter Zainul Abedin ________ (come) from Kishoreganj.", "marks": 1 }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "9. Write a paragraph on 'Your School Garden' by answering the following questions:",
+      "type": "composition",
+      "totalMarks": "10",
+      "topics": [
+        "(a) Where is the garden in your school?",
+        "(b) What kinds of flowers are there in the garden?",
+        "(c) What animals can you find in the garden?",
+        "(d) How do students take care of the garden?",
+        "(e) How does the garden make you feel?"
+      ],
+      "questions": []
+    },
+    {
+      "id": "s10",
+      "title": "10. Write an application to your Headteacher asking for a library membership card.",
+      "type": "composition",
+      "totalMarks": "10",
+      "questions": []
+    }
+  ],
+  "styleSettings": {
+    "fontFamily": "Arial, sans-serif",
+    "bodyFontSize": "12pt",
+    "titleFontSize": "16pt",
+    "marginTop": "50px",
+    "marginBottom": "50px",
+    "marginLeft": "50px",
+    "marginRight": "50px",
+    "lineHeight": "1.5",
+    "titleAlign": "center",
+    "numberingLang": "en"
+  }
+}
